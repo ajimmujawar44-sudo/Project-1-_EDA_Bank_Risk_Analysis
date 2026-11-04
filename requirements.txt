@@ -1,0 +1,11 @@
+# Core data analysis
+numpy
+pandas
+
+# Data visualization
+matplotlib
+seaborn
+
+# Notebook environment
+jupyter
+ipykernel
